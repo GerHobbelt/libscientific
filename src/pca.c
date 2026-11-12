@@ -125,6 +125,15 @@ void PCA(matrix *mx, int scaling, size_t npc, PCAMODEL* model, scisignal *s)
   double ss;
 
   matrix *E; /* data matrix of autoscaled / mean centred object */
+
+  /* Reset the preprocessing of a previous fit: MatrixPreprocess() reuses the
+   * column averages/scalings when they are not empty, so refitting a model
+   * on new data would otherwise center it with the old averages. */
+  DelDVector(&model->colaverage);
+  initDVector(&model->colaverage);
+  DelDVector(&model->colscaling);
+  initDVector(&model->colscaling);
+
   NewMatrix(&E, mx->row, mx->col);
 
   /* Center and scale the input matrix */
@@ -699,10 +708,10 @@ void PCATsqContributions(
 
       /* Calculate difference and squared difference */
       double diff = val_orig - val_recon;
-      if (isfinite(diff)) {
+      if (_isfinite_(diff)) {
         double squared_diff = diff * diff;
-        sum_squared_diff += isfinite(squared_diff) ? squared_diff : 0.0;
-        contributions->data[i][j] = isfinite(squared_diff) ? squared_diff : 0.0;
+        sum_squared_diff += _isfinite_(squared_diff) ? squared_diff : 0.0;
+        contributions->data[i][j] = _isfinite_(squared_diff) ? squared_diff : 0.0;
       } else {
         contributions->data[i][j] = 0.0;
       }
