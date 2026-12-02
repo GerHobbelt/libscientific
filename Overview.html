@@ -1,0 +1,292 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What is libscientific? &mdash; libscientific 1.8.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=b51e6972"></script>
+      <script src="_static/doctools.js?v=9bcbadda"></script>
+      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="Install" href="Install.html" />
+    <link rel="prev" title="The libscientific documentation" href="index.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            libscientific
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1 current"><a class="current reference internal" href="#">What is libscientific?</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#what-can-i-do-with-libscientific">What can I do with libscientific?</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#history">History</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#integration-with-other-open-source-projects">Integration with other open-source projects</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#licensing">Licensing</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="Install.html">Install</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInC.html">Getting started in C</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInC.html#vector-operations">Vector operations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInC.html#matrix-operations">Matrix operations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInC.html#tensor-operations">Tensor operations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInC.html#multivariate-analysis-algorithms">Multivariate analysis algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInC.html#model-persistence-and-serialization-lsm-and-lsb">Model persistence and serialization (.lsm and .lsb)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInPython.html">Getting started in Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInPython.html#vector-operations">Vector operations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInPython.html#matrix-operations">Matrix operations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInPython.html#tensor-operations">Tensor operations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInPython.html#multivariate-analysis-algorithms">Multivariate analysis algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInPython.html#model-persistence-and-serialization-lsm-and-lsb">Model persistence and serialization (.lsm and .lsb)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Licensing.html">Licensing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="C-API.html">C API Reference</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Python-API.html">Python API Reference</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">libscientific</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">What is libscientific?</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/Overview.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="what-is-libscientific">
+<h1>What is libscientific?<a class="headerlink" href="#what-is-libscientific" title="Link to this heading"></a></h1>
+<p>Libscientific aims to do numerical/multivariate and statistical analysis.
+The library is written in C language for almost all the computations except
+for a few methods such as the singular value decomposition (SVD) and
+the eigenvector/eigenvalue transformation from a third-party library, the Lapack library.
+It requires two dependencies: CMake and a c/fortran compiler
+and supports Windows, Linux, macOS, and embedded systems.
+Python bindings are available using ctypes to avoid dependencies.
+The library is distributed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later).</p>
+<p>The project has been published in the Journal of Open Source Software (JOSS):
+<a class="reference external" href="https://doi.org/10.21105/joss.05420">Randazzo, (2023). libscientific: A C framework for multivariate and statistical analysis. Journal of Open Source Software, 8(90), 5420</a>.</p>
+<p>The significant advantage of libscientific is that it does not require dependencies
+unless a c/fortran compiler and CMake. Moreover, the size of the library is under 1.5MB.
+Libscientific also has been tested with old computers.</p>
+<section id="what-can-i-do-with-libscientific">
+<h2>What can I do with libscientific?<a class="headerlink" href="#what-can-i-do-with-libscientific" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><dl class="simple">
+<dt>Multivariate analysis:</dt><dd><ul>
+<li><p>Principal Component Analysis using the NIPALS algorithm</p></li>
+<li><p>Partial Least Squares (PLS) using the NIPALS algorithm (Regression and Classification)</p></li>
+<li><p>Consensus PCA (CPCA) for multi-block data analysis</p></li>
+<li><p>Independent Component Analysis (ICA)</p></li>
+<li><p>Multiple Linear Regression (MLR) using the Ordinary Least Squares algorithm</p></li>
+<li><p>Linear Discriminant Analysis (LDA) using the Fisher algorithm</p></li>
+<li><p>Multi-way unfolding PCA (UPCA) using the S. Wold, P. Geladi and K. Esbensen algorithm</p></li>
+<li><p>Multi-way unfolding PLS (UPLS) using the S. Wold, P. Geladi and K. Esbensen algorithm</p></li>
+<li><p>Variable Importance in Projection (VIP) scores</p></li>
+<li><p>Contributions plot calculation for model interpretation</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Matrix/Vector/Tensor computations:</dt><dd><ul>
+<li><p>Matrix/Vector and Vector/Matrix dot product</p></li>
+<li><p>Matrix/Matrix dot product</p></li>
+<li><p>Vector/Vector dot product</p></li>
+<li><p>Matrix inversion using the Gauss-Jordan algorithm or the LU decomposition</p></li>
+<li><p>Matrix pseudo inversion using the Moore-Penrose formula</p></li>
+<li><p>Matrix transpose</p></li>
+<li><p>Tensor/Tensor dot product</p></li>
+<li><p>Vector/Matrix Kronecker product</p></li>
+<li><p>Tensor/Matrix dot product</p></li>
+<li><p>Tensor transpose</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Statistical analysis:</dt><dd><ul>
+<li><p>Descriptive statistics of a matrix</p></li>
+<li><p>R squared (R^2)</p></li>
+<li><p>Mean absolute error (MAE)</p></li>
+<li><p>Mean squared error (MSE)</p></li>
+<li><p>Robust Mean Squared Error using Blue’s algorithm</p></li>
+<li><p>Root mean squared error (RMSE)</p></li>
+<li><p>Bias estimation (BIAS)</p></li>
+<li><p>Sensitivity binary classification test</p></li>
+<li><p>Positive predicted values binary classification test</p></li>
+<li><p>Receiver operating characteristic curve (ROC)</p></li>
+<li><p>Precision-Recal curve (PR)</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Design of experiment:</dt><dd><ul>
+<li><p>Bifactorial matrix expansion used in design of experiments (DOE)</p></li>
+<li><p>Yates analysis to assess the variable effects in a DOE</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Clustering:</dt><dd><ul>
+<li><p>K-Means with different initialization (Random, ++ and so on) for divisive clustering</p></li>
+<li><p>Hierarchical clustering for aglomerative clustering</p></li>
+<li><p>Hyper grid map which create clusters dividing the hyperspace into a hyper grid and abundance score plot</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Instance/Object selection:</dt><dd><ul>
+<li><p>Most descriptive compound selection</p></li>
+<li><p>Maximum dissimilarity selection</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Optimization:</dt><dd><ul>
+<li><p>Downhill optimization using the Nelder–Mead method aka Simplex method</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Interpolation:</dt><dd><ul>
+<li><p>Natural cubic spline interpolation</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Similarity analysis:</dt><dd><ul>
+<li><p>Euclidean distance analysis</p></li>
+<li><p>Manhattan distance analysis</p></li>
+<li><p>Cosine distance analysis</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Model validation:</dt><dd><ul>
+<li><p>Leave-One-Out</p></li>
+<li><p>K-Fold cross validation</p></li>
+<li><p>Repeated K-Fold cross validation</p></li>
+<li><p>Train/Test split</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Variable selection:</dt><dd><ul>
+<li><p>Genetic agorithm variable selection for PLS only</p></li>
+<li><p>Particle Swarm Optimization variable selection for PLS only</p></li>
+<li><p>Spearman Ranking variable selection for PLS only</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>Model persistence and serialization:</dt><dd><ul>
+<li><p>Zero-dependency binary container format (.lsm) for standalone models (PCA, PLS, CPCA, MLR, LDA, ICA, UPCA, UPLS)</p></li>
+<li><p>Multi-model project bundle container (.lsb) with Table of Contents (TOC) for managing complete modeling pipelines</p></li>
+<li><p>CRC32 data integrity verification and header inspection without full payload decompression</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+</ul>
+</section>
+<section id="history">
+<h2>History<a class="headerlink" href="#history" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>2009: Developed and used during my PhD thesis at the Laboratory of chemometrics and cheminformatics at the University of Perugia</p></li>
+<li><p>2016: Open-source the code release under GPLv3. The development still continue under open-source licence</p></li>
+</ul>
+</section>
+<section id="integration-with-other-open-source-projects">
+<h2>Integration with other open-source projects<a class="headerlink" href="#integration-with-other-open-source-projects" title="Link to this heading"></a></h2>
+<ul class="simple">
+<li><p>Libscientific is the engine of <a class="reference external" href="https://github.com/gmrandazzo/QStudioMetrics">QStudioMetrics</a>, a software to develop easy multivariate analysis</p></li>
+<li><p><a class="reference external" href="https://github.com/gmrandazzo/MolecularFramework">MolecularFramework</a> a c/c++ cheminformatic library to analyze 3D molecules and develop process 3D information for model development</p></li>
+</ul>
+</section>
+<section id="licensing">
+<h2>Licensing<a class="headerlink" href="#licensing" title="Link to this heading"></a></h2>
+<p>This documentation is copiright (C) 2011-2020 by Giuseppe Marco Randazzo</p>
+<p>This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 License. To view a copy of this license, visit <a class="reference external" href="http://creativecommons.org/licenses/by-sa/4.0/">http://creativecommons.org/licenses/by-sa/4.0/</a> or send a letter to Creative Commons, 543 Howard Street, 5th Floor, San Francisco, California, 94105, USA.</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="index.html" class="btn btn-neutral float-left" title="The libscientific documentation" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="Install.html" class="btn btn-neutral float-right" title="Install" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2011, Giuseppe Marco Randazzo.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

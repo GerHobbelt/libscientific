@@ -1,0 +1,194 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Python API Reference &mdash; libscientific 1.8.0 documentation</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=b51e6972"></script>
+      <script src="_static/doctools.js?v=9bcbadda"></script>
+      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="PCA — Principal Component Analysis" href="python_api/pca.html" />
+    <link rel="prev" title="C API Reference" href="C-API.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            libscientific
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="Overview.html">What is libscientific?</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Install.html">Install</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInC.html">Getting started in C</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInC.html#vector-operations">Vector operations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInC.html#matrix-operations">Matrix operations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInC.html#tensor-operations">Tensor operations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInC.html#multivariate-analysis-algorithms">Multivariate analysis algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInC.html#model-persistence-and-serialization-lsm-and-lsb">Model persistence and serialization (.lsm and .lsb)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInPython.html">Getting started in Python</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInPython.html#vector-operations">Vector operations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInPython.html#matrix-operations">Matrix operations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInPython.html#tensor-operations">Tensor operations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInPython.html#multivariate-analysis-algorithms">Multivariate analysis algorithms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="GettingStartedInPython.html#model-persistence-and-serialization-lsm-and-lsb">Model persistence and serialization (.lsm and .lsb)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Licensing.html">Licensing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="C-API.html">C API Reference</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Python API Reference</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#models">Models</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="python_api/pca.html">PCA — Principal Component Analysis</a></li>
+<li class="toctree-l3"><a class="reference internal" href="python_api/pls.html">PLS — Partial Least Squares regression</a></li>
+<li class="toctree-l3"><a class="reference internal" href="python_api/cpca.html">CPCA — Consensus (multi-block) PCA</a></li>
+<li class="toctree-l3"><a class="reference internal" href="python_api/mlr.html">MLR — Multiple Linear Regression</a></li>
+<li class="toctree-l3"><a class="reference internal" href="python_api/lda.html">LDA — Linear Discriminant Analysis</a></li>
+<li class="toctree-l3"><a class="reference internal" href="python_api/upca.html">UPCA — Multi-way PCA</a></li>
+<li class="toctree-l3"><a class="reference internal" href="python_api/upls.html">UPLS — Multi-way PLS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="python_api/clustering.html">Clustering and object selection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="python_api/interpolate.html">Interpolation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="python_api/model_io.html">Model files and bundles</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#data-structures-and-utilities">Data structures and utilities</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="python_api/matrix.html">Matrix</a></li>
+<li class="toctree-l3"><a class="reference internal" href="python_api/vector.html">Vectors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="python_api/tensor.html">Tensor</a></li>
+<li class="toctree-l3"><a class="reference internal" href="python_api/vectlist.html">List of vectors</a></li>
+<li class="toctree-l3"><a class="reference internal" href="python_api/misc.html">Missing values</a></li>
+<li class="toctree-l3"><a class="reference internal" href="python_api/info.html">Library information</a></li>
+<li class="toctree-l3"><a class="reference internal" href="python_api/loadlibrary.html">Library loading</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">libscientific</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">Python API Reference</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/Python-API.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="python-api-reference">
+<h1>Python API Reference<a class="headerlink" href="#python-api-reference" title="Link to this heading"></a></h1>
+<p>Every model follows the same pattern:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">model</span> <span class="o">=</span> <span class="n">PCA</span><span class="p">(</span><span class="n">scaling</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">npc</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>     <span class="c1"># 1. create with the options</span>
+<span class="n">model</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">X</span><span class="p">)</span>                      <span class="c1"># 2. fit on training data</span>
+<span class="n">scores</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">X_new</span><span class="p">)</span>     <span class="c1"># 3. use on new data</span>
+<span class="n">model</span><span class="o">.</span><span class="n">save</span><span class="p">(</span><span class="s2">&quot;model.lsm&quot;</span><span class="p">)</span>           <span class="c1"># 4. save / load</span>
+</pre></div>
+</div>
+<p>Inputs can be Python lists of rows, numpy arrays or
+<a class="reference internal" href="python_api/matrix.html#libscientific.matrix.Matrix" title="libscientific.matrix.Matrix"><code class="xref py py-class docutils literal notranslate"><span class="pre">Matrix</span></code></a> objects (see
+<a class="reference internal" href="python_api/matrix.html#libscientific.matrix.MatrixLike" title="libscientific.matrix.MatrixLike"><code class="xref py py-data docutils literal notranslate"><span class="pre">MatrixLike</span></code></a>). Results are Python lists: the
+documentation of every method gives their exact shape. Wrap them with
+<code class="docutils literal notranslate"><span class="pre">numpy.array(...)</span></code> if you need arrays.</p>
+<p>The examples in the documentation are executed by the test suite, so they
+always match the behaviour of the library.</p>
+<section id="models">
+<h2>Models<a class="headerlink" href="#models" title="Link to this heading"></a></h2>
+<div class="toctree-wrapper compound">
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="python_api/pca.html">PCA — Principal Component Analysis</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_api/pls.html">PLS — Partial Least Squares regression</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_api/cpca.html">CPCA — Consensus (multi-block) PCA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_api/mlr.html">MLR — Multiple Linear Regression</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_api/lda.html">LDA — Linear Discriminant Analysis</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_api/upca.html">UPCA — Multi-way PCA</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_api/upls.html">UPLS — Multi-way PLS</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_api/clustering.html">Clustering and object selection</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_api/interpolate.html">Interpolation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_api/model_io.html">Model files and bundles</a></li>
+</ul>
+</div>
+</section>
+<section id="data-structures-and-utilities">
+<h2>Data structures and utilities<a class="headerlink" href="#data-structures-and-utilities" title="Link to this heading"></a></h2>
+<div class="toctree-wrapper compound">
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="python_api/matrix.html">Matrix</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_api/vector.html">Vectors</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_api/tensor.html">Tensor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_api/vectlist.html">List of vectors</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_api/misc.html">Missing values</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_api/info.html">Library information</a></li>
+<li class="toctree-l1"><a class="reference internal" href="python_api/loadlibrary.html">Library loading</a></li>
+</ul>
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="C-API.html" class="btn btn-neutral float-left" title="C API Reference" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="python_api/pca.html" class="btn btn-neutral float-right" title="PCA — Principal Component Analysis" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2011, Giuseppe Marco Randazzo.</p>
+  </div>
+
+  Built with <a href="https://www.sphinx-doc.org/">Sphinx</a> using a
+    <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a>
+    provided by <a href="https://readthedocs.org">Read the Docs</a>.
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
